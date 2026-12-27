@@ -1,8 +1,8 @@
 {
   "repos": 20,
   "stars": 18,
-  "followers": 51,
-  "commits": 5050,
+  "followers": 52,
+  "commits": 5175,
   "posts": [
     {
       "title": "Migrating four products to ArgoCD without downtime",
@@ -23,5 +23,5 @@
       "date": "Mar 2026"
     }
   ],
-  "updated": "2026-12-21T11:21:13Z"
+  "updated": "2026-12-27T10:49:05Z"
 }
